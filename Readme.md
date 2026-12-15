@@ -31,7 +31,7 @@ pip install -r requirements.txt
 ### CLI（コマンドライン）
 
 ```bash
-python -m md2pdf .cli convert example.md --style github
+python -m md2pdf.cli convert example.md --style github
 ```
 
 オプション:
